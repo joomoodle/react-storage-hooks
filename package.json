@@ -3,8 +3,16 @@
   "version": "0.1.0",
   "description": "Lightweight React hooks for localStorage and sessionStorage with TypeScript support and cross-tab sync",
   "keywords": ["react", "hooks", "localStorage", "sessionStorage", "storage", "typescript"],
-  "author": "",
+  "author": "jdionicio",
   "license": "MIT",
+  "homepage": "https://github.com/joomoodle/react-storage-hooks#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joomoodle/react-storage-hooks.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joomoodle/react-storage-hooks/issues"
+  },
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
